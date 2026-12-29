@@ -1,0 +1,11 @@
+{
+  "name": "demand-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
