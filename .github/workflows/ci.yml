@@ -1,0 +1,19 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read          # CI readonly
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: demand-service
+    steps:
+      - uses: actions/checkout@v7      # download the code
+      - uses: actions/setup-node@v7    # install the Node
+        with:
+          node-version: 24
+      - run: npm test                  # ❌ if any test failled
