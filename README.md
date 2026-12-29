@@ -2,9 +2,12 @@
 
 This project calculates the demand for a product line using a legacy system and a new system. The legacy system is written in Perl and uses MySQL, while the new system is written in TypeScript and uses Postgres.
 
+
+```text
                     ┌─> legacy (Perl + MySQL)
 client ─> facade ──┤
                     └─> new (TypeScript + Postgres)
+```
 
 ## Migration order
 | Order | Route | Access | Logic | Why this position |
