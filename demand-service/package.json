@@ -6,6 +6,6 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12"
+    "@types/node": "^24.19.5"
   }
 }
